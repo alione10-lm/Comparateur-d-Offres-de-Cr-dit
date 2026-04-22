@@ -3,8 +3,8 @@
 @layer base {
     :root {
         --background: oklch(0.9911 0 0);
-        --foreground: oklch(0.2046 0 0);
-        --card: oklch(0.9911 0 0);
+        --foreground: oklch(34.477% 0.00559 17.044);
+        --card: oklch(100% 0.00011 271.152);
         --card-foreground: oklch(0.2046 0 0);
         --popover: oklch(0.9911 0 0);
         --popover-foreground: oklch(0.4386 0 0);
@@ -39,4 +39,9 @@
     --color-destructive: var(--destructive);
 }
 
-/* 2. Hna kanhtotou les variables dyalek li fihom l'alwan b oklch */
+.detail {
+    display: none;
+}
+.card:focus .detail {
+    display: block;
+}
